@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Othello.Contract\Othello.Contract.csproj" />
+    <ProjectReference Include="..\Othello.Engine\Othello.Engine.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38A841F2-9614-453B-AB59-60A4F162CB78}|Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.cgt390parkj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38A841F2-9614-453B-AB59-60A4F162CB78}|Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj|solutionrelative:othello.ai.cgt390parkj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{386A8721-8B77-25DA-4E45-4AC9B721C1F6}|Othello.Contract\\Othello.Contract.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.contract\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{386A8721-8B77-25DA-4E45-4AC9B721C1F6}|Othello.Contract\\Othello.Contract.csproj|solutionrelative:othello.contract\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8530FCE1-59AC-53AF-1CF5-DB98A9B6BFCD}|Othello.Engine\\Othello.Engine.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.engine\\gamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8530FCE1-59AC-53AF-1CF5-DB98A9B6BFCD}|Othello.Engine\\Othello.Engine.csproj|solutionrelative:othello.engine\\gamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4795427D-8AA5-B1BA-35C1-85B67AEB45C1}|Othello.AI.Random1\\Othello.AI.Random1.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.random1\\random1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4795427D-8AA5-B1BA-35C1-85B67AEB45C1}|Othello.AI.Random1\\Othello.AI.Random1.csproj|solutionrelative:othello.ai.random1\\random1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38A841F2-9614-453B-AB59-60A4F162CB78}|Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.cgt390parkj\\othello.ai.cgt390parkj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{38A841F2-9614-453B-AB59-60A4F162CB78}|Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj|solutionrelative:othello.ai.cgt390parkj\\othello.ai.cgt390parkj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8530FCE1-59AC-53AF-1CF5-DB98A9B6BFCD}|Othello.Engine\\Othello.Engine.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.engine\\gamerunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8530FCE1-59AC-53AF-1CF5-DB98A9B6BFCD}|Othello.Engine\\Othello.Engine.csproj|solutionrelative:othello.engine\\gamerunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{386A8721-8B77-25DA-4E45-4AC9B721C1F6}|Othello.Contract\\Othello.Contract.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.contract\\iothelloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{386A8721-8B77-25DA-4E45-4AC9B721C1F6}|Othello.Contract\\Othello.Contract.csproj|solutionrelative:othello.contract\\iothelloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{386A8721-8B77-25DA-4E45-4AC9B721C1F6}|Othello.Contract\\Othello.Contract.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.contract\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{386A8721-8B77-25DA-4E45-4AC9B721C1F6}|Othello.Contract\\Othello.Contract.csproj|solutionrelative:othello.contract\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4795427D-8AA5-B1BA-35C1-85B67AEB45C1}|Othello.AI.Random1\\Othello.AI.Random1.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.random1\\othello.ai.random1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4795427D-8AA5-B1BA-35C1-85B67AEB45C1}|Othello.AI.Random1\\Othello.AI.Random1.csproj|solutionrelative:othello.ai.random1\\othello.ai.random1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{128B4EA4-6CF7-8AC9-F0EB-B574F4F819D9}|Othello.AI.Random4\\Othello.AI.Random4.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.random4\\random4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{128B4EA4-6CF7-8AC9-F0EB-B574F4F819D9}|Othello.AI.Random4\\Othello.AI.Random4.csproj|solutionrelative:othello.ai.random4\\random4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B24BAC1-79A3-2979-0E18-501225DA6D7A}|Othello.AI.Random3\\Othello.AI.Random3.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.random3\\random3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B24BAC1-79A3-2979-0E18-501225DA6D7A}|Othello.AI.Random3\\Othello.AI.Random3.csproj|solutionrelative:othello.ai.random3\\random3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6961DE84-37D8-38E7-D0D8-E30B34269627}|Othello.AI.Random2\\Othello.AI.Random2.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ai.random2\\random2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6961DE84-37D8-38E7-D0D8-E30B34269627}|Othello.AI.Random2\\Othello.AI.Random2.csproj|solutionrelative:othello.ai.random2\\random2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D26584BF-C810-409F-EA8C-39CE20A97B4E}|Othello.UI\\Othello.UI.csproj|c:\\users\\jpjpj\\downloads\\head2head_othello\\othello.ui\\othello.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D26584BF-C810-409F-EA8C-39CE20A97B4E}|Othello.UI\\Othello.UI.csproj|solutionrelative:othello.ui\\othello.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameRunner.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Engine\\GameRunner.cs",
+              "RelativeDocumentMoniker": "Othello.Engine\\GameRunner.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Engine\\GameRunner.cs",
+              "RelativeToolTip": "Othello.Engine\\GameRunner.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:12:49.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameLogic.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Engine\\GameLogic.cs",
+              "RelativeDocumentMoniker": "Othello.Engine\\GameLogic.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Engine\\GameLogic.cs",
+              "RelativeToolTip": "Othello.Engine\\GameLogic.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAewCsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:47:34.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IOthelloAI.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Contract\\IOthelloAI.cs",
+              "RelativeDocumentMoniker": "Othello.Contract\\IOthelloAI.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Contract\\IOthelloAI.cs",
+              "RelativeToolTip": "Othello.Contract\\IOthelloAI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:42:54.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Contract\\Class1.cs",
+              "RelativeDocumentMoniker": "Othello.Contract\\Class1.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Contract\\Class1.cs",
+              "RelativeToolTip": "Othello.Contract\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:42:48.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Othello.UI.csproj",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.UI\\Othello.UI.csproj",
+              "RelativeDocumentMoniker": "Othello.UI\\Othello.UI.csproj",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.UI\\Othello.UI.csproj",
+              "RelativeToolTip": "Othello.UI\\Othello.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T11:35:11.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Othello.AI.CGT390ParkJ.csproj",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj",
+              "RelativeDocumentMoniker": "Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj",
+              "RelativeToolTip": "Othello.AI.CGT390ParkJ\\Othello.AI.CGT390ParkJ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T03:49:25.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Contract\\Models.cs",
+              "RelativeDocumentMoniker": "Othello.Contract\\Models.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.Contract\\Models.cs",
+              "RelativeToolTip": "Othello.Contract\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T20:07:13.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Random3.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random3\\Random3.cs",
+              "RelativeDocumentMoniker": "Othello.AI.Random3\\Random3.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random3\\Random3.cs",
+              "RelativeToolTip": "Othello.AI.Random3\\Random3.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T20:00:42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Random2.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random2\\Random2.cs",
+              "RelativeDocumentMoniker": "Othello.AI.Random2\\Random2.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random2\\Random2.cs",
+              "RelativeToolTip": "Othello.AI.Random2\\Random2.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T20:05:04.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Random4.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random4\\Random4.cs",
+              "RelativeDocumentMoniker": "Othello.AI.Random4\\Random4.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random4\\Random4.cs",
+              "RelativeToolTip": "Othello.AI.Random4\\Random4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T20:00:27.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.CGT390ParkJ\\Program.cs",
+              "RelativeDocumentMoniker": "Othello.AI.CGT390ParkJ\\Program.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.CGT390ParkJ\\Program.cs",
+              "RelativeToolTip": "Othello.AI.CGT390ParkJ\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAUwBoAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:59:19.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Othello.AI.Random1.csproj",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random1\\Othello.AI.Random1.csproj",
+              "RelativeDocumentMoniker": "Othello.AI.Random1\\Othello.AI.Random1.csproj",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random1\\Othello.AI.Random1.csproj",
+              "RelativeToolTip": "Othello.AI.Random1\\Othello.AI.Random1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T19:58:05.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Random1.cs",
+              "DocumentMoniker": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random1\\Random1.cs",
+              "RelativeDocumentMoniker": "Othello.AI.Random1\\Random1.cs",
+              "ToolTip": "C:\\Users\\jpjpj\\Downloads\\head2head_othello\\Othello.AI.Random1\\Random1.cs",
+              "RelativeToolTip": "Othello.AI.Random1\\Random1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:57:55.682Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
