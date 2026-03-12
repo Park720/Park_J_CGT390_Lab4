@@ -1,5 +1,4 @@
 ﻿###Intro
-
 This project is to show the use of negamax algorithm with alpha beta pruning within the game of othello.
 Since I did not know much about othello, I had to learn how to win the game and how to implement negamax and alpha beta pruning.
 I looked up on how to win the game and found that there are many important strategies and I decided to focus on some of them.
